@@ -2,7 +2,7 @@
 A Skate 3 game created by Claude AI. 
 # Skate 3 Launcher V3
 
-An unofficial Windows launcher for **Skate 3 Community Edition**. It checks your Skate 3 disc image, starts the game in one click, lets you change your skater name, and shows you where every built-in mod lives in the game.
+An unofficial Windows launcher for **Revamp 3**. It checks your Skate 3 disc image, starts the game in one click, lets you change your skater name, and shows you where every built-in mod lives in the game.
 
 > **No game files are included.** You need your own copy of Skate 3 (a disc image made from your own Xbox 360 disc) and Skate 3 Community Edition. This project isn't affiliated with or endorsed by Electronic Arts.
 
@@ -203,3 +203,4 @@ x86_64-w64-mingw32-gcc -O2 -municode -mwindows -static \
 ## Disclaimer
 
 This is an unofficial fan-made tool. It contains no game code, assets or disc images, and it doesn't modify or decrypt game files. Skate 3 is a trademark of Electronic Arts Inc.
+This game is also partly used with Skate 3 Community Edition. 
