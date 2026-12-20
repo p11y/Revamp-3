@@ -1,6 +1,8 @@
 # Revamp-3
-A Skate 3 game created by Claude AI. 
+A Skate 3 game created by Claude AI.  
 # Skate 3 Launcher V3
+
+JOIN THE DISCORD FOR MORE PROVIDED FILES THAT ARE REQUIRED FOR THE GAME. https://discord.gg/DnHNBxUzb2
 
 An unofficial Windows launcher for **Revamp 3**. It checks your Skate 3 disc image, starts the game in one click, lets you change your skater name, and shows you where every built-in mod lives in the game.
 
